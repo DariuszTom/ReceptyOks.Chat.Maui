@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ReceptyOks.Chat.Maui/ReceptyOks.Chat.Maui.csproj" />
+  <Project Path="ReceptyOks.Chat.Maui.Tests/ReceptyOks.Chat.Maui.Tests.csproj" />
+</Solution>
