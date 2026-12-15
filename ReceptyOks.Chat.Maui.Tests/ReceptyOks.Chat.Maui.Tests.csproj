@@ -10,21 +10,21 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="coverlet.collector" Version="10.1.0">
+    <PackageReference Include="coverlet.collector" Version="10.1.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.1" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <!-- The test host does not need image/font processing from the referenced MAUI library. -->
-    <PackageReference Include="Microsoft.Maui.Resizetizer" Version="11.0.0" ExcludeAssets="all" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net11.0-windows10.0.19041'" />
-    <PackageReference Include="Microsoft.Maui.Resizetizer" Version="10.0.71" ExcludeAssets="all" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041'" />
+    <PackageReference Include="Microsoft.Maui.Resizetizer" Version="11.0.20" ExcludeAssets="all" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net11.0-windows10.0.19041'" />
+    <PackageReference Include="Microsoft.Maui.Resizetizer" Version="10.0.130" ExcludeAssets="all" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net10.0-windows10.0.19041'" />
     <PackageReference Include="Moq" Version="4.21.0" />
     <PackageReference Include="NUnit" Version="5.0.0" />
     <PackageReference Include="NUnit.Analyzers" Version="4.15.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="NUnit3TestAdapter" Version="6.3.1" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
   </ItemGroup>
 
   <ItemGroup>

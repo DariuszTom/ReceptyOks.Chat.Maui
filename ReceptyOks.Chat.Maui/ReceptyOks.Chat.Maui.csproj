@@ -51,21 +51,31 @@
 
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
 		<PackageReference Include="Indiko.Maui.Controls.Markdown" Version="1.10.0" />
-		<PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.0.1" />
+		<PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
 
 		<PackageReference Include="UraniumUI" Version="3.0.0" />
 		<PackageReference Include="UraniumUI.Icons.MaterialSymbols" Version="3.0.0" />
 		<PackageReference Include="UraniumUI.Material" Version="3.0.0" />
 	</ItemGroup>
 
-	<!-- Per-TFM dependency versions. .NET 10 floors are the lowest allowed by UraniumUI 3.0 / Indiko 1.10 (MAUI >= 10.0.71). -->
+
+
+	<!-- Per-TFM dependency versions. CommunityToolkit.Maui 16.x is the last line with .NET 10 assets; 18.x is .NET 11 only. -->
+
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '10.0'">
-		<PackageReference Include="CommunityToolkit.Maui" Version="14.0.0" />
-		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.71" />
+
+		<PackageReference Include="CommunityToolkit.Maui" Version="16.0.0" />
+
+		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.130" />
+
 	</ItemGroup>
+
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '11.0'">
-		<PackageReference Include="CommunityToolkit.Maui" Version="17.0.0" />
-		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.0" />
+
+		<PackageReference Include="CommunityToolkit.Maui" Version="18.0.0" />
+
+		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.20" />
+
 	</ItemGroup>
 
 	<ItemGroup>
