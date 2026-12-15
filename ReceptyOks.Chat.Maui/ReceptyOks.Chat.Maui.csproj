@@ -58,14 +58,24 @@
 		<PackageReference Include="UraniumUI.Material" Version="3.0.0" />
 	</ItemGroup>
 
+
+
 	<!-- Per-TFM dependency versions. CommunityToolkit.Maui 16.x is the last line with .NET 10 assets; 18.x is .NET 11 only. -->
+
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '10.0'">
+
 		<PackageReference Include="CommunityToolkit.Maui" Version="16.0.0" />
+
 		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.130" />
+
 	</ItemGroup>
+
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '11.0'">
+
 		<PackageReference Include="CommunityToolkit.Maui" Version="18.0.0" />
+
 		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.20" />
+
 	</ItemGroup>
 
 	<ItemGroup>

@@ -11,3 +11,10 @@ Update the package references in `ReceptyOks.Chat.Maui.Tests.csproj`:
 No source-breaking API changes are expected.
 
 **Done when**: the test project builds and all tests pass.
+
+## Research (confirmed against repo)
+
+- Only file affected: `ReceptyOks.Chat.Maui.Tests/ReceptyOks.Chat.Maui.Tests.csproj` (TFMs net10/net11 windows; ProjectReference to the app project).
+- Observed current versions match the plan.
+- `Microsoft.Maui.Resizetizer` is referenced with `ExcludeAssets="all"` to override the transitive version that comes in through Maui.Controls. It must stay at the same version as Maui.Controls from task 01 (10.0.130 / 11.0.20), otherwise restore reports an NU1605 downgrade.
+- No API diffs flagged for the test packages.
