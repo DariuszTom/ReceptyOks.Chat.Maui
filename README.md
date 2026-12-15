@@ -1,7 +1,8 @@
 # ReceptyOks.Chat.Maui
 
 [![NuGet](https://img.shields.io/nuget/vpre/ReceptyOks.Chat.Maui.svg)](https://www.nuget.org/packages/ReceptyOks.Chat.Maui)
-[![Release](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/release.yml/badge.svg)](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/release.yml)
+[![.NET](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/dotnet.yml/badge.svg)](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/dotnet.yml)
+[![CodeQL](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/codeql.yml/badge.svg)](https://github.com/DariuszTom/ReceptyOks.Chat.Maui/actions/workflows/codeql.yml)
 
 Reusable .NET MAUI AI chat view: streaming replies, Markdown rendering, attachments (image / PDF / text),
 conversation history, themeable resources, English UI by default with a built-in Polish preset.

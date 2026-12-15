@@ -1,5 +1,5 @@
-# Builds, tests and packs ReceptyOks.Chat.Maui. Publishing to NuGet.org happens only for tags matching v*
-# and uses NuGet.org Trusted Publishing (OIDC): requires a Trusted Publishing policy on nuget.org for
+# Publishes ReceptyOks.Chat.Maui to NuGet.org when a tag matching v* is pushed (CI for pushes/PRs is in dotnet.yml).
+# Uses NuGet.org Trusted Publishing (OIDC): requires a Trusted Publishing policy on nuget.org for
 # DariuszTom/ReceptyOks.Chat.Maui with workflow file release.yml, and the repository secret NUGET_USER
 # (nuget.org profile name, not e-mail).
 
@@ -7,10 +7,7 @@ name: Release
 
 on:
   push:
-    branches: [ "main" ]
     tags: [ "v*" ]
-  pull_request:
-    branches: [ "main" ]
   workflow_dispatch:
 
 permissions:
@@ -22,7 +19,7 @@ env:
   DOTNET_CLI_TELEMETRY_OPTOUT: true
 
 jobs:
-  pack:
+  release:
     runs-on: windows-latest
     steps:
     - uses: actions/checkout@v4
