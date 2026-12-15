@@ -1,0 +1,469 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": ""
+  },
+  "analysisStartTime": "2026-12-15T21:27:26.0286811Z",
+  "analysisEndTime": "2026-12-15T21:27:28.151024Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 2,
+      "issues": 1,
+      "incidents": 15,
+      "effort": 0
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 0,
+        "Optional": 0,
+        "Potential": 0,
+        "Information": 15
+      },
+      "category": {
+        "Pkg": 15
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 0,
+      "properties": {
+        "appName": "ReceptyOks.Chat.Maui",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net10.0-android",
+          "net11.0-android",
+          "net10.0-windows10.0.19041.0",
+          "net11.0-windows10.0.19041.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 15,
+        "numberOfCodeFiles": 15,
+        "linesTotal": 2097,
+        "linesOfCode": 2097,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "479da273-24cc-4edc-993d-61acab754c5c",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027CommunityToolkit.Mvvm\u0027 8.4.2 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "CommunityToolkit.Mvvm, 8.4.2",
+              "protected": "CommunityToolkit.Mvvm, 8.4.2"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "CommunityToolkit.Mvvm, 8.4.2",
+            "protectedSnippet": "CommunityToolkit.Mvvm, 8.4.2",
+            "label": "CommunityToolkit.Mvvm 8.4.2",
+            "properties": {
+              "PackageId": "CommunityToolkit.Mvvm",
+              "PackageVersion": "8.4.2",
+              "PackageNewVersion": "8.4.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7007fa36-5f6b-4610-a564-de0b610fb033",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Indiko.Maui.Controls.Markdown\u0027 1.10.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Indiko.Maui.Controls.Markdown, 1.10.0",
+              "protected": "Indiko.Maui.Controls.Markdown, 1.10.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "Indiko.Maui.Controls.Markdown, 1.10.0",
+            "protectedSnippet": "Indiko.Maui.Controls.Markdown, 1.10.0",
+            "label": "Indiko.Maui.Controls.Markdown 1.10.0",
+            "properties": {
+              "PackageId": "Indiko.Maui.Controls.Markdown",
+              "PackageVersion": "1.10.0",
+              "PackageNewVersion": "1.10.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "337894eb-251a-484a-8308-49786089d2a8",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.Extensions.AI.Abstractions\u0027 11.0.1; proposed upgrade to 11.1.0.",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.AI.Abstractions, 11.0.1",
+              "protected": "Microsoft.Extensions.AI.Abstractions, 11.0.1"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "Microsoft.Extensions.AI.Abstractions, 11.0.1",
+            "protectedSnippet": "Microsoft.Extensions.AI.Abstractions, 11.0.1",
+            "label": "Microsoft.Extensions.AI.Abstractions 11.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.AI.Abstractions",
+              "PackageVersion": "11.0.1",
+              "PackageNewVersion": "11.1.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9529c66b-1ee1-451c-906b-bc8e156a7671",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027UraniumUI\u0027 3.0.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "UraniumUI, 3.0.0",
+              "protected": "UraniumUI, 3.0.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "UraniumUI, 3.0.0",
+            "protectedSnippet": "UraniumUI, 3.0.0",
+            "label": "UraniumUI 3.0.0",
+            "properties": {
+              "PackageId": "UraniumUI",
+              "PackageVersion": "3.0.0",
+              "PackageNewVersion": "3.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "83d40eb8-4249-47ac-a9f9-73d773631b24",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027UraniumUI.Material\u0027 3.0.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "UraniumUI.Material, 3.0.0",
+              "protected": "UraniumUI.Material, 3.0.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "UraniumUI.Material, 3.0.0",
+            "protectedSnippet": "UraniumUI.Material, 3.0.0",
+            "label": "UraniumUI.Material 3.0.0",
+            "properties": {
+              "PackageId": "UraniumUI.Material",
+              "PackageVersion": "3.0.0",
+              "PackageNewVersion": "3.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "44c38e29-1f56-4a06-b962-38d9fe58f58d",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027UraniumUI.Icons.MaterialSymbols\u0027 3.0.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "UraniumUI.Icons.MaterialSymbols, 3.0.0",
+              "protected": "UraniumUI.Icons.MaterialSymbols, 3.0.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "UraniumUI.Icons.MaterialSymbols, 3.0.0",
+            "protectedSnippet": "UraniumUI.Icons.MaterialSymbols, 3.0.0",
+            "label": "UraniumUI.Icons.MaterialSymbols 3.0.0",
+            "properties": {
+              "PackageId": "UraniumUI.Icons.MaterialSymbols",
+              "PackageVersion": "3.0.0",
+              "PackageNewVersion": "3.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "1b9c7771-3a24-47e1-9060-54291d7ddbe1",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027CommunityToolkit.Maui\u0027 14.0.0; proposed upgrade to 18.0.0.",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "CommunityToolkit.Maui, 14.0.0",
+              "protected": "CommunityToolkit.Maui, 14.0.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "CommunityToolkit.Maui, 14.0.0",
+            "protectedSnippet": "CommunityToolkit.Maui, 14.0.0",
+            "label": "CommunityToolkit.Maui 14.0.0",
+            "properties": {
+              "PackageId": "CommunityToolkit.Maui",
+              "PackageVersion": "14.0.0",
+              "PackageNewVersion": "18.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0fcd88dc-65ff-4975-a6be-e6924032c132",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.Maui.Controls\u0027 10.0.71; proposed upgrade to 11.0.20.",
+          "projectPath": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Maui.Controls, 10.0.71",
+              "protected": "Microsoft.Maui.Controls, 10.0.71"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui\\ReceptyOks.Chat.Maui.csproj",
+            "snippet": "Microsoft.Maui.Controls, 10.0.71",
+            "protectedSnippet": "Microsoft.Maui.Controls, 10.0.71",
+            "label": "Microsoft.Maui.Controls 10.0.71",
+            "properties": {
+              "PackageId": "Microsoft.Maui.Controls",
+              "PackageVersion": "10.0.71",
+              "PackageNewVersion": "11.0.20",
+              "PackageReplacements": null
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 0,
+      "properties": {
+        "appName": "ReceptyOks.Chat.Maui.Tests",
+        "projectKind": "WinUI",
+        "frameworks": [
+          "net10.0-windows10.0.19041",
+          "net11.0-windows10.0.19041"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 7,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 3535,
+        "linesOfCode": 882,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "1237be68-0d3f-47df-bbed-536eb0d17fb4",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027coverlet.collector\u0027 10.1.0; proposed upgrade to 10.1.1.",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "coverlet.collector, 10.1.0",
+              "protected": "coverlet.collector, 10.1.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "coverlet.collector, 10.1.0",
+            "protectedSnippet": "coverlet.collector, 10.1.0",
+            "label": "coverlet.collector 10.1.0",
+            "properties": {
+              "PackageId": "coverlet.collector",
+              "PackageVersion": "10.1.0",
+              "PackageNewVersion": "10.1.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "78a05a72-60df-4815-b2ed-7460bef73238",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.NET.Test.Sdk\u0027 18.11.1; proposed upgrade to 18.13.0.",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.NET.Test.Sdk, 18.11.1",
+              "protected": "Microsoft.NET.Test.Sdk, 18.11.1"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "Microsoft.NET.Test.Sdk, 18.11.1",
+            "protectedSnippet": "Microsoft.NET.Test.Sdk, 18.11.1",
+            "label": "Microsoft.NET.Test.Sdk 18.11.1",
+            "properties": {
+              "PackageId": "Microsoft.NET.Test.Sdk",
+              "PackageVersion": "18.11.1",
+              "PackageNewVersion": "18.13.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "31f749d7-e98d-444b-a3b0-d26c1618734f",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Microsoft.Maui.Resizetizer\u0027 10.0.71; proposed upgrade to 11.0.20.",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Maui.Resizetizer, 10.0.71",
+              "protected": "Microsoft.Maui.Resizetizer, 10.0.71"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "Microsoft.Maui.Resizetizer, 10.0.71",
+            "protectedSnippet": "Microsoft.Maui.Resizetizer, 10.0.71",
+            "label": "Microsoft.Maui.Resizetizer 10.0.71",
+            "properties": {
+              "PackageId": "Microsoft.Maui.Resizetizer",
+              "PackageVersion": "10.0.71",
+              "PackageNewVersion": "11.0.20",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d6e8869a-2cae-465d-9643-9adccf64ee1d",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027Moq\u0027 4.21.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Moq, 4.21.0",
+              "protected": "Moq, 4.21.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "Moq, 4.21.0",
+            "protectedSnippet": "Moq, 4.21.0",
+            "label": "Moq 4.21.0",
+            "properties": {
+              "PackageId": "Moq",
+              "PackageVersion": "4.21.0",
+              "PackageNewVersion": "4.21.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "a3e3c722-c6ce-43d2-b7f4-a852bc4563b6",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027NUnit\u0027 5.0.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "NUnit, 5.0.0",
+              "protected": "NUnit, 5.0.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "NUnit, 5.0.0",
+            "protectedSnippet": "NUnit, 5.0.0",
+            "label": "NUnit 5.0.0",
+            "properties": {
+              "PackageId": "NUnit",
+              "PackageVersion": "5.0.0",
+              "PackageNewVersion": "5.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0fabba4a-a468-4cd4-8910-afa1420d07b8",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027NUnit.Analyzers\u0027 4.15.0 (included in this upgrade).",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "NUnit.Analyzers, 4.15.0",
+              "protected": "NUnit.Analyzers, 4.15.0"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "NUnit.Analyzers, 4.15.0",
+            "protectedSnippet": "NUnit.Analyzers, 4.15.0",
+            "label": "NUnit.Analyzers 4.15.0",
+            "properties": {
+              "PackageId": "NUnit.Analyzers",
+              "PackageVersion": "4.15.0",
+              "PackageNewVersion": "4.15.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d7605150-e3ed-4da7-b8de-f1b0fa3c56a0",
+          "ruleId": "Pkg.0001",
+          "description": "Project references \u0027NUnit3TestAdapter\u0027 6.3.1; proposed upgrade to 6.4.0.",
+          "projectPath": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "NUnit3TestAdapter, 6.3.1",
+              "protected": "NUnit3TestAdapter, 6.3.1"
+            },
+            "kind": "File",
+            "path": "ReceptyOks.Chat.Maui.Tests\\ReceptyOks.Chat.Maui.Tests.csproj",
+            "snippet": "NUnit3TestAdapter, 6.3.1",
+            "protectedSnippet": "NUnit3TestAdapter, 6.3.1",
+            "label": "NUnit3TestAdapter 6.3.1",
+            "properties": {
+              "PackageId": "NUnit3TestAdapter",
+              "PackageVersion": "6.3.1",
+              "PackageNewVersion": "6.4.0",
+              "PackageReplacements": null
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "Pkg.0001": {
+      "id": "Pkg.0001",
+      "isFeature": false,
+      "description": "Project references a package included in this upgrade.\n\nThe project references one of the packages being upgraded. This finding records the reference (current and proposed version) so the assessment lists every affected project even when no breaking API changes were detected.",
+      "label": "Project references an upgraded package",
+      "severity": "Information",
+      "effort": 0
+    }
+  }
+}
