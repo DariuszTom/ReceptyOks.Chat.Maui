@@ -58,10 +58,10 @@
 		<PackageReference Include="UraniumUI.Material" Version="3.0.0" />
 	</ItemGroup>
 
-	<!-- Per-TFM dependency versions: .NET 10 hosts get the .NET 10 builds of MAUI / CommunityToolkit. -->
+	<!-- Per-TFM dependency versions. .NET 10 floors are the lowest allowed by UraniumUI 3.0 / Indiko 1.10 (MAUI >= 10.0.71). -->
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '10.0'">
-		<PackageReference Include="CommunityToolkit.Maui" Version="16.0.0" />
-		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.130" />
+		<PackageReference Include="CommunityToolkit.Maui" Version="14.0.0" />
+		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.71" />
 	</ItemGroup>
 	<ItemGroup Condition="$([MSBuild]::GetTargetFrameworkVersion('$(TargetFramework)')) == '11.0'">
 		<PackageReference Include="CommunityToolkit.Maui" Version="17.0.0" />

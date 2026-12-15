@@ -3,6 +3,8 @@
 ## 1.0.0-preview.2 (unreleased)
 
 - Moved to its own repository: https://github.com/DariuszTom/ReceptyOks.Chat.Maui
+- Added `net10.0-android` / `net10.0-windows10.0.19041.0` targets alongside .NET 11. .NET 10 hosts need `Microsoft.Maui.Controls >= 10.0.71` (floor set by UraniumUI 3.0 / Indiko 1.10) and get `CommunityToolkit.Maui >= 14.0.0`.
+- XAML namespaces use explicit `clr-namespace` declarations so XamlC resolves them on MAUI 10 (release builds).
 
 ## 1.0.0-preview.1
 

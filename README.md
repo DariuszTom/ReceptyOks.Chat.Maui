@@ -17,7 +17,7 @@ Full usage, required host registrations, theming keys and permissions: **[packag
 
 | Path | Purpose |
 |---|---|
-| `ReceptyOks.Chat.Maui/` | The package (`net11.0-android`, `net11.0-windows10.0.19041.0`) |
+| `ReceptyOks.Chat.Maui/` | The package (`net10.0` and `net11.0` × Android / Windows 10.0.19041) |
 | `ReceptyOks.Chat.Maui.Tests/` | NUnit + Moq unit tests |
 | `docs/ChatPackagePlan.md` | Design decisions and roadmap |
 
