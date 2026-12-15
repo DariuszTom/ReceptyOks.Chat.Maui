@@ -1,4 +1,4 @@
-namespace ReceptyOks.Chat.Maui.Resources;
+﻿namespace ReceptyOks.Chat.Maui.Resources;
 
 /// <summary>
 /// Materializes the package theme into a page's resources: primitive defaults (colors, brushes)
@@ -51,7 +51,9 @@ internal static class ChatTheme
     private static bool HostDefines(ResourceDictionary? host, string key)
         => host is not null && host.TryGetValue(key, out _);
 
-    private static AppThemeBinding Theme(Color light, Color dark) => new() { Light = light, Dark = dark };
+    // AppThemeBinding itself is internal in MAUI 10; the public markup extension yields the same binding on all versions.
+    private static BindingBase Theme(Color light, Color dark)
+        => ((IMarkupExtension<BindingBase>)new AppThemeBindingExtension { Light = light, Dark = dark }).ProvideValue(null!);
 
     private static Style BuildActionButton(Func<string, Color> palette)
     {
