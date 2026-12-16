@@ -18,7 +18,7 @@
 		<!-- Package metadata (overrides the app-wide version from Directory.Build.props) -->
 		<IsPackable>true</IsPackable>
 		<PackageId>ReceptyOks.Chat.Maui</PackageId>
-		<Version>1.0.0-preview.2</Version>
+		<Version>1.0.0</Version>
 		<PackageVersion>$(Version)</PackageVersion>
 		<AssemblyVersion>1.0.0.0</AssemblyVersion>
 		<FileVersion>1.0.0.0</FileVersion>

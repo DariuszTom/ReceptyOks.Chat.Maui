@@ -8,7 +8,7 @@ Reusable .NET MAUI AI chat view: streaming replies, Markdown rendering, attachme
 conversation history, themeable resources, English UI by default with a built-in Polish preset.
 
 ```
-dotnet add package ReceptyOks.Chat.Maui --prerelease
+dotnet add package ReceptyOks.Chat.Maui
 ```
 
 Full usage, required host registrations, theming keys and permissions: **[package README](ReceptyOks.Chat.Maui/README.md)**.
@@ -32,7 +32,7 @@ dotnet pack ReceptyOks.Chat.Maui/ReceptyOks.Chat.Maui.csproj -c Release -o artif
 ## Release
 
 1. Bump `<Version>` in `ReceptyOks.Chat.Maui/ReceptyOks.Chat.Maui.csproj` and update `ReceptyOks.Chat.Maui/CHANGELOG.md`.
-2. `git tag -a v1.0.0-preview.2 -m "v1.0.0-preview.2"` and `git push origin v1.0.0-preview.2`.
+2. `git tag -a v1.1.0 -m "v1.1.0"` and `git push origin v1.1.0`.
 3. `release.yml` tests, packs, publishes to NuGet.org via Trusted Publishing (OIDC) and creates a GitHub release.
 
 Originally extracted from [ReceptyOksSolution](https://github.com/DariuszTom/ReceptyOksSolution).
